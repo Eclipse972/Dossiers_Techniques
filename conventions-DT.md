@@ -33,43 +33,31 @@ Ici se trouvent mes règles pour le développement de mon site de dossiers techn
 # Arborescence
 ```
 /
-├── public/                         # Dossier racine accessible via le web
-│   ├── index.php                   # Point d'entrée principal de l'application
-│   ├── CSS/                        # feuilles de style
-│   ├── JS/                         # Fichiers JavaScript
-│   │   ├── accueil.js              # création de la page d'accueil
-│   │   ├── gerer-menu.js           # Construction du menu
-│   │   └── creer-nomenclature.js   # contruction de la nomenclature
-│   ├── images/                     # images du site
-│   ├── supports/					# Dossier contenant les supports (alternateur, bouton-poussoir, ...)
-│   │   ├── alternateur/			# dossier de l'alternateur
-│   │   │   ├── images/             # Images du support
-│   │   │   ├── fichiers/           # Images du support
-│   │   │   └── alternateur.zip     # archive à télécharger
-│   │   └── bouton-poussoir/		# même structure que alternateur/
-│   └── .htaccess                   # Configuration Apache pour la réécriture d'URL
+├── public/                     # Racine web
+│   ├── CSS/                    # Feuilles de style
+│   ├── JS/                     # Scripts JavaScript (menu, nomenclature, accueil)
+│   ├── images/                 # Images globales du site
+│   └── supports/               # Un sous-dossier par support (21 supports)
+│       └── {nom-support}/      # Ex: alternateur/, cric-bouteille/…
+│           ├── images/         # Photos et illustrations du support
+│           └── fichiers/       # Fichiers eDrawing (.EASM, .EPRT…)
 │
-├── src/                            # Tous les scripts du projet (PHP, config, templates)
-│   ├── Controleur/                 # Contrôleurs (gestion des requêtes HTTP)
-│   |   ├── SupportControleur.php   # classe-mère de tous les supports
-│   |   └── AutrePageControleur.php # controleur pour les pages qutre celle d'un dossier technique (accueil, contact, ...)
-│   ├── Modele/                     # Modèles (logique métier et données)
-│   ├── Exceptions/                 # Exceptions personnalisées
-│	├── Vue/                        # Templates Twig
-│	│	├── supports/				# templates spécifique à chaque support
-│	│	├── No-template.html.twig	# structure des noms de template
-│	│	└── numerotation-template.md # la numérotaion des templates expliquée
-│   └── config/                     # Fichiers de configuration
-│       ├── routes.php              # Définition des routes
-│       └── dependances.php         # Définitions des dépendances (conteneur PSR-11)
-├── documentation/                  # Documentation du projet (local uniquement)
-├── old-site/                       # Ancien site conservé pour référence (local uniquement)
-├── vendor/                         # Dépendances gérées par Composer
-├── composer.json                   # Dépendances PHP et règles d'autochargement
-├── composer.lock                   # Fige les versions précises des dépendances
-├── maj-site.conf                   # fichier de configuration pour mon script maj-site
-├── conventions-DT.md               # Conventions de programmation pour le projet et l'agent IA
-└── README.md                       # Documentation du projet
+├── src/                        # Code source de l'application
+│   ├── Controleur/             # Un contrôleur par support + SupportControleur (classe mère) + AutrePageControleur
+│   ├── Modele/                 # Logique métier (Nomenclature, Lien)
+│   ├── Vue/                    # Templates Twig globaux
+│   │   └── supports/           # Un sous-dossier de templates par support (21 supports)
+│   └── config/                 # Configuration : routes et dépendances
+│
+├── documentation/              # Documentation locale du projet
+├── old-site/                   # Ancien site conservé pour référence
+├── vendor/                     # Dépendances Composer
+├── composer.json
+├── composer.lock
+├── conventions-DT.md
+├── maj-site.conf
+├── verifier-routes.conf
+└── README.md
 ```
 
 # Architecture applicative
