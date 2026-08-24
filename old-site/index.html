@@ -21,7 +21,7 @@
             margin: 0;
         }
 
-        header, section, footer, main {
+        header, section, main {
             width: calc(var(--largeur_1e_colonne) + var(--largeur_2e_colonne) + 8px);
             margin: auto;
         }
@@ -67,39 +67,6 @@
             gap: 32px;
             padding: 40px 20px;
             box-sizing: border-box;
-        }
-
-        footer {
-            background-color: var(--couleur2);
-            margin-top: 9px;
-            display: flex;
-            justify-content: center;
-        }
-
-        footer img {
-            height: 40px;
-            vertical-align: middle;
-            margin: 9px 0;
-        }
-
-        footer p {
-            margin: auto;
-            font-size: 16px;
-            color: var(--couleur5);
-        }
-
-        footer a {
-            text-decoration: none;
-            color: var(--couleur5);
-            padding: 3px;
-        }
-
-        footer a:hover { background-color: var(--couleur2); }
-
-        /* --- Zone de redirection --- */
-        #illustration {
-            width: 160px;
-            height: 160px;
         }
 
         #message-redirection {
@@ -182,13 +149,6 @@
 
 </section>
 </main>
-
-<footer>
-    <p>Site optimisé pour <img src="/images/chrome.png" alt="Logo Chrome" /> et <img src="/images/firefox.png" alt="Logo Firefox" />
-        - <a target="_blank" href="http://faq.sw.free.fr">Ma FAQ SolidWorks</a>
-        - dernière mise à jour du 30 mai 2026
-    </p>
-</footer>
 
 <script>
     const DUREE = 8;
