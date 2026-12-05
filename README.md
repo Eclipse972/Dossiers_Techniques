@@ -1,6 +1,27 @@
-# Dossiers_Techniques
+# Dossiers techniques
 
-Ceci est le code de mon site de dossiers techniques en ligne que je réalise pour mes élèves. Son adresse est: dossiers.techniques.free.fr
+Site de dossiers techniques en ligne, réalisé pour mes élèves de lycée professionnel (construction mécanique).
+Adresse : dossiers.techniques.free.fr
 
-Toutes les informations relatives au site sont sur la carte mentale nommée "Dossiers techniques.mm".
-Une branche de la carte est consacrée à la création d'un dossier technique. Pour le moment il n'y a pas d'outils d'assistance. Cela ce fait les mains dans le cambouis.
+Stack : PHP 8, Slim 4, Twig, JavaScript sans framework.
+Les informations générales sont sur la carte mentale « Dossiers techniques.mm ».
+
+## Documentation
+
+Conventions de développement :
+- [Langages](documentation/langages.md)
+- [Frameworks et bibliothèques](documentation/frameworks-et-bibliotheques.md)
+- [Gestion des dépendances](documentation/gestion-des-dependances.md)
+- [Arborescence](documentation/arborescence.md)
+- [Architecture applicative](documentation/architecture-applicative.md)
+- [Format des données JSON](documentation/format-des-donnees-json.md)
+- [JavaScript](documentation/javascript.md)
+- [Style d'écriture des noms](documentation/style-d-ecriture-des-noms.md)
+- [Conventions de nommage](documentation/conventions-de-nommage.md)
+- [Pratiques de code](documentation/pratiques-de-code.md)
+- [Gestion des exceptions](documentation/gestion-des-exceptions.md)
+- [Documentation](documentation/documentation.md)
+- [Qualité](documentation/qualite.md)
+
+Création d'un dossier technique :
+- [Créer un dossier technique](documentation/creer-dossier-technique.md)
