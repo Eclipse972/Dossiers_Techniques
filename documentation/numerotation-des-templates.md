@@ -1,7 +1,8 @@
-# une numérotation pour indiquer la filation des templates
-Je sera amené à créer un certain nombre de templates. J'ai besoin un moyen de connaitre la filiation d'un template sans l'ouvrir. Mon idée est d'utiliser une numérotation.
+# Numérotation des templates
 
-# les règles
+Je serai amené à créer un certain nombre de templates. J'ai besoin d'un moyen de connaître la filiation d'un template sans l'ouvrir. Mon idée est d'utiliser une numérotation.
+
+## Les règles
 1. Chaque fichier templates commencent par un nombre pour indiquer sa filiation.
 	Le nombre de chiffre indique la génération
 	- 1 chiffre : génération 1 (racine)
@@ -15,12 +16,12 @@ Je sera amené à créer un certain nombre de templates. J'ai besoin un moyen de
 
 3. zéro n'est pas utilisé car zéro ne peut être un numéro de rang.
 
-# Limites
+## Limites
 Ce système suppose qu'une même fratrie ne dépasse pas 9 membres.
 Au-delà, la numérotation deviendrait ambiguë
 Ex: 112 est il le douzième enfant de 1? ou le deuxième enfant de 11?
 
-# Remarque
+## Remarque
 Le classement alphabétique dans l'explorateur de fichiers ne
 reflète pas la hiérarchie (111 apparaît avant 12), mais cela n'a
 aucun impact sur le fonctionnement de l'application.

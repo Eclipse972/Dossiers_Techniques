@@ -14,6 +14,7 @@ Conventions de développement :
 - [Gestion des dépendances](documentation/gestion-des-dependances.md)
 - [Arborescence](documentation/arborescence.md)
 - [Architecture applicative](documentation/architecture-applicative.md)
+- [Numérotation des templates](documentation/numerotation-des-templates.md)
 - [Format des données JSON](documentation/format-des-donnees-json.md)
 - [JavaScript](documentation/javascript.md)
 - [Style d'écriture des noms](documentation/style-d-ecriture-des-noms.md)
@@ -25,3 +26,5 @@ Conventions de développement :
 
 Création d'un dossier technique :
 - [Créer un dossier technique](documentation/creer-dossier-technique.md)
+- [Pages d'un dossier technique](documentation/pages-d-un-dossier-technique.md)
+- [Fichiers d'un support](documentation/fichiers-d-un-support.md)

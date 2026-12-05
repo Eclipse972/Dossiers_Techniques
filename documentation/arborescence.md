@@ -7,9 +7,10 @@
 │   ├── JS/                     # Scripts JavaScript (menu, nomenclature, accueil)
 │   ├── images/                 # Images globales du site
 │   └── supports/               # Un sous-dossier par support (21 supports)
-│       └── {nom-support}/      # Ex: alternateur/, cric-bouteille/…
+│       └── {pti_nom}/          # Ex: alternateur/, cric-bouteille/…
 │           ├── images/         # Photos et illustrations du support
-│           └── fichiers/       # Fichiers eDrawing (.EASM, .EPRT…)
+│           ├── fichiers/       # Fichiers eDrawing (.EASM, .EPRT…)
+│           └── {pti_nom}.zip   # Archive de la maquette (facultative)
 │
 ├── src/                        # Code source de l'application
 │   ├── Controleur/             # Un contrôleur par support + SupportControleur (classe mère) + AutrePageControleur
