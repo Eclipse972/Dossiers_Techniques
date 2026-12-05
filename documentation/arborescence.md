@@ -19,8 +19,11 @@
 │   └── config/                 # Configuration : routes et dépendances
 │
 ├── documentation/              # Documentation locale du projet
+│
 ├── old-site/                   # Ancien site conservé pour référence
+│
 ├── vendor/                     # Dépendances Composer
+│
 ├── composer.json
 ├── composer.lock
 ├── maj-site.conf
