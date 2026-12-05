@@ -1,10 +1,12 @@
 # Qualité
 
 ## Tests
-Outils à définir
+> [!todo] Tests
+> Outils à définir.
 
 ## Sécurité
-À définir
+> [!todo] Sécurité
+> À définir.
 
 ## Performance
 - Backend : LiteSpeed Cache (LSCache) activé depuis cPanel, sans modification du code.

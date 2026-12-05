@@ -4,7 +4,6 @@ Site de dossiers techniques en ligne, réalisé pour mes élèves de lycée prof
 Adresse : dossiers.techniques.free.fr
 
 Stack : PHP 8, Slim 4, Twig, JavaScript sans framework.
-Les informations générales sont sur la carte mentale « Dossiers techniques.mm ».
 
 ## Documentation
 
@@ -20,7 +19,6 @@ Conventions de développement :
 - [Style d'écriture des noms](documentation/style-d-ecriture-des-noms.md)
 - [Conventions de nommage](documentation/conventions-de-nommage.md)
 - [Pratiques de code](documentation/pratiques-de-code.md)
-- [Gestion des exceptions](documentation/gestion-des-exceptions.md)
 - [Documentation](documentation/documentation.md)
 - [Qualité](documentation/qualite.md)
 
