@@ -35,7 +35,7 @@ class BrideHydrauliqueControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			null,
+			'bride-hydraulique.zip',
 			[],
 			[],
 		);
