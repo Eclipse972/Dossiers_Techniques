@@ -1,7 +1,7 @@
 # Dossiers techniques
 
 Site de dossiers techniques en ligne, réalisé pour mes élèves de lycée professionnel (construction mécanique).
-Adresse : dossiers.techniques.free.fr
+Adresse : dossiers-techniques.seache.fr
 
 Stack : PHP 8, Slim 4, Twig, JavaScript sans framework.
 
