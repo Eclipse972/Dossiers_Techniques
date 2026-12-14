@@ -1,7 +1,6 @@
-# Dossiers techniques
+# Mes dossiers techniques en ligne
 
-Site de dossiers techniques en ligne, réalisé pour mes élèves de lycée professionnel (construction mécanique).
-Adresse : dossiers-techniques.seache.fr
+Site réalisé pour mes élèves de lycée pro. Il s'agit d'une numérisation des systèmes que j'utilise avec mes élèves. AUparavant j'imprimais chaque dossier technique. Dossier a peine lu et utilisisable quasiment qu'une seule fois. L'objectif avec ce site est "zéro papier".
 
 URL : dossiers-techniques.seache.fr
 
