@@ -27,7 +27,6 @@
 │
 ├── composer.json
 ├── composer.lock
-├── maj-site.conf
-├── verifier-routes.conf
+├── maj-site.conf               # configuration locale de la publication (non versionné, voir publier-le-site.md)
 └── README.md
 ```

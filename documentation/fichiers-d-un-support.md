@@ -1,7 +1,7 @@
 # Fichiers d'un support
 
 Chaque support a un dossier dans `public/supports/`, nommé d'après son pti_nom.
-Voir [créer un dossier technique](creer-dossier-technique.md) pour le choix du pti_nom.
+Voir [créer un dossier technique](creer-dossier-technique.md) pour le choix du pti_nom, et [préparer la maquette](preparer-la-maquette.md) pour produire ces fichiers.
 
 ```
 public/supports/{pti_nom}/

@@ -22,7 +22,11 @@ Conventions de développement :
 - [Documentation](documentation/documentation.md)
 - [Qualité](documentation/qualite.md)
 
-Création d'un dossier technique :
-- [Créer un dossier technique](documentation/creer-dossier-technique.md)
-- [Pages d'un dossier technique](documentation/pages-d-un-dossier-technique.md)
+Création d'un dossier technique (ajouter un support au site) :
+- [Créer un dossier technique](documentation/creer-dossier-technique.md) : la procédure complète en 7 étapes, à lire en premier
+- [Préparer la maquette](documentation/preparer-la-maquette.md)
 - [Fichiers d'un support](documentation/fichiers-d-un-support.md)
+- [Templates d'un support](documentation/templates-d-un-support.md)
+- [Contrôleur d'un support](documentation/controleur-d-un-support.md)
+- [Pages d'un dossier technique](documentation/pages-d-un-dossier-technique.md)
+- [Publier le site](documentation/publier-le-site.md)
