@@ -20,7 +20,7 @@ Le pti_nom est un nom en kebab-case associé au support, par exemple `pince-de-r
 - l'URL de base : `/pince-de-robot`
 - le dossier des fichiers : `public/supports/pince-de-robot/`
 - le dossier des templates : `src/Vue/supports/pince-de-robot/`
-- les noms de l'archive zip et de certains fichiers : `pince-de-robot.zip`, `dessin-pince-de-robot.png`
+- les noms qui en découlent : l'archive zip `pince-de-robot.zip` et l'image du dessin d'ensemble `dessin-pince-de-robot.png`
 
 Dans le code, le pti_nom est la valeur passée en 3ᵉ paramètre à `hydrate()`, stockée dans la propriété `$dossier` du contrôleur. C'est aussi la clé `dossier` de la liste de la page d'accueil.
 
@@ -28,6 +28,8 @@ Règles :
 - minuscules, sans accent, en toutes lettres (pas de sigle), mots séparés par des tirets
 - unique, puisqu'il forme l'URL
 - à ne plus changer ensuite, car cela casserait les liens existants
+
+**Conséquence sur le nom de l'archive :** le nom de l'archive zip n'est pas choisi, il est **imposé** par le pti_nom. Le contrôleur ne reçoit pas ce nom : il le calcule à partir du pti_nom. Choisir le pti_nom revient donc à nommer l'archive `{pti_nom}.zip`. Une archive portant un autre nom ne sera jamais trouvée par le site.
 
 À ne pas confondre avec :
 - le nom de la classe du contrôleur, en PascalCase (`PinceRobotControleur`)
