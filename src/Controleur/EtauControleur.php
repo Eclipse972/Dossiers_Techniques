@@ -38,7 +38,7 @@ class EtauControleur extends SupportControleur
 		Lien::ajouter('http://laparrej.free.fr/pro_sw.htm#e', "site de Jérôme Laparre");
 		return $this->renduApropos(
 			$reponse,
-			true,
+			false,
 			["maquette construite à partir des classes d'équivalence"],
 			Lien::obtenir()
 		);
