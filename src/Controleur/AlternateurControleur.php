@@ -35,7 +35,7 @@ class AlternateurControleur extends SupportControleur
 	public function aPropos(Request $requete, Response $reponse): Response {
 		return $this->renduApropos(
 			$reponse,
-			'alternateur.zip',
+			true,
 			[
 				'contient deux configurations complémentaires',
 				"dessin de l'éclaté"

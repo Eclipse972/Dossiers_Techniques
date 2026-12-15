@@ -150,22 +150,26 @@ abstract class SupportControleur
 	/**
 	 * Rendu des pages à propos
 	 *
-	 * @param Response      $reponse        Objet réponse HTTP
-	 * @param string|null	$archiveZip     Chemin relatif vers l'archive ZIP (null si indisponible)
-	 * @param array			$descriptionZip liste de chaine de caractère
+	 * Le nom de l'archive n'est pas un paramètre : il se déduit du pti_nom.
+	 * Toute archive d'un support s'appelle {pti_nom}.zip et se trouve
+	 * directement dans public/supports/{pti_nom}/.
+	 *
+	 * @param Response	$reponse		Objet réponse HTTP
+	 * @param bool		$archiveZip		true si le support a une archive zip, false sinon
+	 * @param array		$descriptionZip liste de chaine de caractère
 	 * 										['texte 1', 'texte 2', ... ]
 	 * @param array         $listeLien      Liste de liens associés, chaque entrée sous la forme
 	 *                                      ['url' => string, 'texte' => string]
 	 * @return Response
 	 */
-	public function renduApropos(Response $reponse, ?string $archiveZip, array $descriptionZip, array $listeLien): Response
+	public function renduApropos(Response $reponse, bool $archiveZip, array $descriptionZip, array $listeLien): Response
 	{
 		return $this->vue->render($reponse, '13-page-a-propos.html.twig', [
 			'support'		=> $this->nom,
 			'logo'			=> $this->logo,
 			'du'			=> $this->article_du,
 			'dossier'		=> $this->dossier,
-			'archiveZip'	=> $archiveZip,
+			'archiveZip'	=> $archiveZip ? $this->dossier . '.zip' : null,
 			'descriptionZip'=> $descriptionZip,
 			'listeLien'		=> $listeLien,
 		]);

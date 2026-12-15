@@ -24,6 +24,7 @@ Règles :
 - les fichiers eDrawing vont dans `public/supports/{pti_nom}/fichiers/`, avec leur extension **en majuscules** (`.EPRT` pièce, `.EASM` assemblage, `.EDRW` mise en plan)
 - les images vont dans `public/supports/{pti_nom}/images/`
 - l'archive zip va directement dans `public/supports/{pti_nom}/`
+- l'archive zip s'appelle **obligatoirement** `{pti_nom}.zip` : le nom n'est pas choisi, il est calculé par le contrôleur
 - pour la nomenclature, le fichier et l'image d'une ligne portent **le même nom** (seule l'extension change)
 
 Voir [fichiers d'un support](fichiers-d-un-support.md) pour l'arborescence complète et les règles Git.

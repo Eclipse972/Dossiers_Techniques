@@ -71,7 +71,7 @@ class MonSupportControleur extends SupportControleur
      */
     public function aPropos(Request $requete, Response $reponse): Response
     {
-        return $this->renduApropos($reponse, 'mon-support.zip', [], []);
+        return $this->renduApropos($reponse, true, [], []);
     }
 
     /**
@@ -114,7 +114,7 @@ class MonSupportControleur extends SupportControleur
 
 | Paramètre | Contenu |
 |---|---|
-| `$archiveZip` | nom de l'archive, relatif au dossier du support (`'mon-support.zip'`), ou `null` s'il n'y en a pas : la page affiche alors « Archive zip non disponible » |
+| `$archiveZip` | `true` s'il y a une archive, `false` sinon. Le nom du fichier n'est pas passé : il vaut `{pti_nom}.zip` |
 | `$descriptionZip` | liste de phrases décrivant les particularités de la maquette, par exemple `["par défaut le corps est caché", "rajout d'une contrainte limite"]`. Le HTML est accepté. |
 | `$listeLien` | liste de liens associés, chacun sous la forme `['url' => '...', 'texte' => '...']` |
 

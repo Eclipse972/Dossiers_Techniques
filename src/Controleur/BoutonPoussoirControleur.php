@@ -38,7 +38,7 @@ class BoutonPoussoirControleur extends SupportControleur
 		Lien::ajouter('http://laparrej.free.fr/pro_sw.htm#b', "site de Jérôme Laparre");
 		return $this->renduApropos(
 			$reponse,
-			'BP.zip',
+			true,
 			[
 				'configuration contenant un écorché',
 				'sous-ensembles fixe et mobile',

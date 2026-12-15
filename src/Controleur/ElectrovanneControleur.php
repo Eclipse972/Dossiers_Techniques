@@ -38,7 +38,7 @@ class ElectrovanneControleur extends SupportControleur
 		Lien::ajouter('http://laparrej.free.fr/pro_sw.htm#e', "site de Jérôme Laparre");
 		return $this->renduApropos(
 			$reponse,
-			'electrovanne.zip',
+			true,
 			[
 				"une des configurations est un écorché",
 				"la maquette est fixe",

@@ -9,7 +9,7 @@ Ce sont les méthodes abstraites de `SupportControleur`.
 
 | Page | URL | Méthode de rendu | Remarque |
 |---|---|---|---|
-| À propos | `/{pti_nom}` | `renduApropos($reponse, $zip, $descriptions, $liens)` | `$zip` vaut `null` s'il n'y a pas d'archive ; voir [contrôleur d'un support](controleur-d-un-support.md) |
+| À propos | `/{pti_nom}` | `renduApropos($reponse, $zip, $descriptions, $liens)` | `$zip` est un booléen : `true` s'il y a une archive, `false` sinon ; voir [contrôleur d'un support](controleur-d-un-support.md) |
 | Mise en situation | `/{pti_nom}/mise-en-situation` | `renduPageMiseEnSituation($reponse)` | template `mise-en-situation.html.twig` |
 | Dessin d'ensemble | `/{pti_nom}/dessin-densemble` | `renduDessinDensemble($reponse)` | image `dessin-{pti_nom}.png`, fichier `{pti_nom}.EDRW` |
 | Nomenclature | `/{pti_nom}/nomenclature` | `renduNomenclature($reponse, $donnees)` | voir ci-dessous |

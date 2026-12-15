@@ -35,7 +35,7 @@ class PinceRobotControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'pince-de-robot.zip',
+			true,
 			[
 				"par défaut le corps est caché",
 				"rajout d'une contrainte limite"

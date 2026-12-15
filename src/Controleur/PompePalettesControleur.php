@@ -35,7 +35,7 @@ class PompePalettesControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'pompe-a-palettes.zip',
+			true,
 			["contient une configuration pour les étapes de l'assemblage"],
 			[]
 		);

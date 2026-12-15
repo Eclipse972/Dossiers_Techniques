@@ -35,7 +35,7 @@ class CricBouteilleControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'cric-bouteille.zip',
+			true,
 			[
 				"le fichier s'apelle Assemblage2",
 				"la maquette est mobile",
