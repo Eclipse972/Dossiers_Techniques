@@ -27,4 +27,4 @@ Donner le même nom à une pièce et à sa classe d'équivalence écrase l'une d
 
 ## Git
 - Les fichiers eDrawing et les images sont versionnés, sinon leurs modifications et suppressions ne seraient pas suivies.
-- Les archives `.zip` sont ignorées (`.gitignore`), car certaines dépassent les 100 Mo, limite de GitHub.
+- Les archives `.zip` sont ignorées (`.gitignore`). Ce sont des binaires déjà compressés : rien ne garantit qu'une archive ne dépassera pas un jour les 100 Mo, la limite de GitHub, et en attendant chaque version s'ajoute entièrement à l'historique.

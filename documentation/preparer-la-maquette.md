@@ -40,7 +40,7 @@ Elle est facultative. Quand elle existe, la page « à propos » en propose le t
 
 Elle contient la maquette SolidWorks. Si elle diffère de la maquette « standard », chaque particularité est signalée à l'élève par une phrase passée au contrôleur (par exemple « par défaut le corps est caché »). Voir [contrôleur d'un support](controleur-d-un-support.md).
 
-Les archives `.zip` ne sont **pas versionnées** (`.gitignore`) : certaines dépassent les 100 Mo, limite de GitHub. Elles sont envoyées au serveur lors de la publication (voir [publier le site](publier-le-site.md)) mais ne se retrouvent pas dans un clone du dépôt.
+Les archives `.zip` ne sont **pas versionnées** (`.gitignore`) : ce sont des binaires déjà compressés, et rien ne garantit qu'une archive ne dépassera pas un jour les 100 Mo, la limite de GitHub. Elles sont envoyées au serveur lors de la publication (voir [publier le site](publier-le-site.md)) mais ne se retrouvent pas dans un clone du dépôt.
 
 ## Erreur classique
 Donner le même nom à une pièce et à sa classe d'équivalence : l'une des deux images écrase l'autre. Exemple : `piston`.
