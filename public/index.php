@@ -1,7 +1,12 @@
 <?php
 
+# le site est en développement si le dossier qui contient public/
+# commence par "dev" (ex : devDossier-technique)
+$dossierSite = basename(dirname(__DIR__));
+$modeDev     = str_starts_with($dossierSite, 'dev');
+
 # forcer l'affichage des erreurs pour le site de developpement
-if (substr(__DIR__, 18, 3) == 'dev') {
+if ($modeDev) {
 	ini_set('display_errors', 1);
 	error_reporting(E_ALL);
 }
@@ -24,7 +29,6 @@ $app = AppFactory::create();
 require __DIR__ . '/../src/config/routes.php';
 
 // --- Gestion des erreurs ---
-$modeDev    = (substr(__DIR__, 18, 3) == 'dev');
 $pageErreur = new AutrePageControleur($conteneur->get(Twig::class));
 $factory    = $app->getResponseFactory();
 $errorMiddleware = $app->addErrorMiddleware($modeDev, true, true);
