@@ -19,7 +19,9 @@ Conventions de développement :
 - [Conventions de nommage](documentation/conventions-de-nommage.md)
 - [Pratiques de code](documentation/pratiques-de-code.md)
 - [Documentation](documentation/documentation.md)
-- [Qualité](documentation/qualite.md)
+- [Tests](documentation/tests.md)
+- [Sécurité](documentation/securite.md)
+- [Performance](documentation/performance.md)
 
 Création d'un dossier technique (ajouter un support au site) :
 - [Créer un dossier technique](documentation/creer-dossier-technique.md) : la procédure complète en 7 étapes, à lire en premier

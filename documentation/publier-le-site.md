@@ -58,7 +58,7 @@ C'est une convention fragile : elle dépend de la longueur du chemin sur le serv
 1. Publier sur le site de développement.
 2. Contrôler (voir ci-dessous).
 3. Publier sur le site de production.
-4. Si une page ne se met pas à jour, purger le cache du serveur (voir [qualité](qualite.md), section Performance).
+4. Si une page ne se met pas à jour, purger le cache du serveur (voir [performance](performance.md)).
 
 ## Liste de contrôle pour un nouveau support
 Sur le site de développement :
