@@ -35,7 +35,7 @@ class CambreuseControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'cambreuse.zip',
+			true,
 			[],
 			[]
 		);

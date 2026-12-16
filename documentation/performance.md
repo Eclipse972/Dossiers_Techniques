@@ -1,14 +1,4 @@
-# Qualité
-
-## Tests
-> [!todo] Tests
-> Outils à définir.
-
-## Sécurité
-> [!todo] Sécurité
-> À définir.
-
-## Performance
+# Performance
 - Backend : LiteSpeed Cache (LSCache) activé depuis cPanel, sans modification du code.
 - Contrôle fin du cache par en-tête HTTP depuis les contrôleurs Slim via `withHeader()` sur l'objet réponse.
   PSR-7 étant immuable, `withHeader()` retourne une nouvelle instance — toujours réassigner avant de passer la réponse à Twig :

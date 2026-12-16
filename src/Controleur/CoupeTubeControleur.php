@@ -38,7 +38,7 @@ class CoupeTubeControleur extends SupportControleur
 		Lien::ajouter('https://www.leroymerlin.fr/produits/coupe-tubes-minicut-i-pro-minicut-ii-pro-pour-de-tuyaux-3-16-mm-88326399.html', "chez Leroy Merlin");
 		return $this->renduApropos(
 			$reponse,
-			'mini-coupe-tube.zip',
+			true,
 			["contient aussi d'autres mises en plan"],
 			Lien::obtenir()
 		);

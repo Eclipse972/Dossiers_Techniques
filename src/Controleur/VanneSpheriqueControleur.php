@@ -35,7 +35,7 @@ class VanneSpheriqueControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'vanne-spherique.zip',
+			true,
 			["Ajout d'une contrainte limite pour simuler les fins de course angulaire du levier."],
 			[]
 		);

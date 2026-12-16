@@ -35,7 +35,7 @@ class PinceMarquageControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'pince-de-marquage.zip',
+			true,
 			[
 				"les rouleaux ne roulent pas correctement sur la came",
 				"dessin d'ensemble absent"

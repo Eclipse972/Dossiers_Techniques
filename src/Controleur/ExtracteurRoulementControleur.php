@@ -35,7 +35,7 @@ class ExtracteurRoulementControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'extracteur_de_roulement.zip',
+			true,
 			[],
 			[]
 		);

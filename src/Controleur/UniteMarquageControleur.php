@@ -35,7 +35,7 @@ class UniteMarquageControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'unite-de-marquage.zip',
+			true,
 			[
 				"plusieurs fichiers au lieu d'utiliser des configurations",
 				"le fichier préhenseur pour étude d'ouverture permet de voir le fonctionnement",

@@ -35,7 +35,7 @@ class Butee5axesControleur extends SupportControleur
     public function aPropos(Request $requete, Response $reponse): Response {
         return $this->renduApropos(
 			$reponse,
-			'butee-5-axes.zip',
+			true,
 			[
 				"chaque axe fait l'objet d'une configuration dans le fichier Butée",
 				"éclaté sur un fichier séparé",
